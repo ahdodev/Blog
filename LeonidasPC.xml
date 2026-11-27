@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="LeonidasPC.xsl"?>
+<catalogo>
+  <producto id="P001">
+    <imagen>cpu.png</imagen>
+    <titulo>Procesador Ryzen 5 7600</titulo>
+    <marca>AMD</marca>
+    <precio moneda="EUR">199.90</precio>
+    <valoracion>5</valoracion>
+    <opiniones>320</opiniones>
+  </producto>
+  <producto id="P002">
+    <imagen>gpu.png</imagen>
+    <titulo>Tarjeta gráfica RTX 4060</titulo>
+    <marca>NVIDIA</marca>
+    <precio moneda="EUR">299.00</precio>
+    <valoracion>4</valoracion>
+    <opiniones>185</opiniones>
+  </producto>
+  <producto id="P003">
+    <imagen>ram.png</imagen>
+    <titulo>Memoria RAM DDR5 16 GB</titulo>
+    <marca>Kingston</marca>
+    <precio moneda="EUR">64.95</precio>
+    <valoracion>4</valoracion>
+    <opiniones>97</opiniones>
+  </producto>
+  <producto id="P004">
+    <imagen>ssd.png</imagen>
+    <titulo>Disco SSD 1 TB</titulo>
+    <marca>Samsung</marca>
+    <precio moneda="EUR">79.99</precio>
+    <valoracion>5</valoracion>
+    <opiniones>412</opiniones>
+  </producto>
+  <producto id="P005">
+    <imagen>teclado.png</imagen>
+    <titulo>Teclado mecánico RGB</titulo>
+    <marca>Redragon</marca>
+    <precio moneda="EUR">49.90</precio>
+    <valoracion>3</valoracion>
+    <opiniones>56</opiniones>
+  </producto>
+  <blog>
+    <entrada id="E001">
+      <titulo>Black Friday en Leonidas PC</titulo>
+      <fecha>27/11/2026</fecha>
+      <autor>Álvaro</autor>
+      <texto>Este finde tenemos descuentos en gráficas y procesadores. Si llevas tiempo queriendo montarte un PC, es el momento.</texto>
+    </entrada>
+    <entrada id="E002">
+      <titulo>Cómo elegir tu primera gráfica</titulo>
+      <fecha>20/11/2026</fecha>
+      <autor>Álvaro</autor>
+      <texto>Para jugar en 1080p con una RTX 4060 vas sobrado. Si quieres 1440p, mejor algo más potente.</texto>
+    </entrada>
+    <entrada id="E003">
+      <titulo>¿Merece la pena un SSD?</titulo>
+      <fecha>15/11/2026</fecha>
+      <autor>Álvaro</autor>
+      <texto>Sí, totalmente. Windows y los juegos cargan muchísimo más rápido que con un disco duro normal.</texto>
+    </entrada>
+  </blog>
+</catalogo>
